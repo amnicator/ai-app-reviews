@@ -1,0 +1,241 @@
+review_key,category,app,stars,is_complaint,labeled_by,matches_v3_term
+17aab8d99df8,speed_reliability,ChatGPT,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0c812517d5c2,speed_reliability,Meta AI,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4448938db061,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+54d5f244301e,speed_reliability,Gemini,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f9906f1b1063,speed_reliability,Claude,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8bf069bed460,speed_reliability,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ca486010080d,speed_reliability,Meta AI,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5659eaa50663,speed_reliability,Gemini,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+01113ae1f140,speed_reliability,Gemini,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ae99361e96f7,speed_reliability,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7e5899e5bdd1,speed_reliability,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dcd7eb54e1e2,speed_reliability,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4d33a1c7eb8e,speed_reliability,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8f9bb975fb3b,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+28ce91c2e8ed,speed_reliability,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+16fb87fd52bc,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+9f949d0af338,speed_reliability,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+62e2c893830f,speed_reliability,ChatGPT,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c269c23973c7,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1b3f18a2334a,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e571a3dae068,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+56f85761c071,speed_reliability,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+548f9e3d8c3e,speed_reliability,ChatGPT,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+40f731fcc071,speed_reliability,Meta AI,4,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+732c0d0f09ea,speed_reliability,Gemini,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7531e3f70228,speed_reliability,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e03271d0c6f7,speed_reliability,ChatGPT,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c135172a2618,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e8caee3e2ff3,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e21dd95ceaa0,speed_reliability,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+93a43af5540f,cost_limits,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e18717615385,cost_limits,ChatGPT,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7240aecb14b5,cost_limits,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d2b6c0e36dba,cost_limits,Meta AI,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+22c92a2325cf,cost_limits,Claude,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+82e9ff1449dd,cost_limits,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+db9e69777120,cost_limits,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5a77a0aa03bc,cost_limits,ChatGPT,3,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7c59b5754b6c,cost_limits,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+af23d0492d65,cost_limits,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4e2a1d380d79,cost_limits,Perplexity,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+63ae1c309848,cost_limits,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+20f0d78a5746,cost_limits,Gemini,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+905353edbfbf,cost_limits,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5feb054b9284,cost_limits,Gemini,4,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6deec6dab05f,cost_limits,Gemini,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8697be7c51ff,cost_limits,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ccfd01c06e73,cost_limits,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b23a12e348fb,cost_limits,Claude,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b88c7d99052d,cost_limits,Meta AI,3,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b97328813286,cost_limits,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d8f14fcc12ca,cost_limits,Claude,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0e7fed2fb157,cost_limits,ChatGPT,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+3e57d0052da7,cost_limits,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1c4dfaa158b3,cost_limits,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1bbfb931e08d,cost_limits,Claude,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5143013d02e7,cost_limits,Claude,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5d6815065443,cost_limits,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a19480336897,cost_limits,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+379207239599,cost_limits,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a79ec135f5e2,privacy,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ab891d030fe7,privacy,ChatGPT,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5d298043e27f,privacy,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+34a506387e99,privacy,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+915fab0d0a0f,privacy,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b9b677db5695,privacy,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d9ee3eba0017,privacy,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+026598aa0c12,privacy,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+019f25124062,privacy,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f3423d983f1e,privacy,Meta AI,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f69c7d8e2dd9,privacy,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+25b3d56c2b31,privacy,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a5477f64f0f6,privacy,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d3c01202074c,privacy,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ed9269d6dfb1,privacy,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dfaff166497c,privacy,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+831842e5eae1,privacy,ChatGPT,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+41ff80065477,privacy,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a369b4a696ff,privacy,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+51db75c5a026,privacy,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+51b775aca245,privacy,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4f05867ae6e9,privacy,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1a338c74ce1a,privacy,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1050aa804f81,privacy,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5410f544a1d4,privacy,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+726b68c6f2a5,privacy,ChatGPT,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+82017649da80,privacy,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6d3b3ca29e00,privacy,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c758c0f2755e,privacy,Meta AI,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6dc96efa461b,privacy,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dcf84d1ce0f3,answer_quality,Meta AI,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+87ce9cf707fc,answer_quality,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5d175ecbb7e0,answer_quality,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+163d0812a96f,answer_quality,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5dfce6bb095c,answer_quality,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+51b9e31acc82,answer_quality,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+e08854c4f6c4,answer_quality,ChatGPT,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4aeb484df5db,answer_quality,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0ca3ffa992ce,answer_quality,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+777feafe645c,answer_quality,Meta AI,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+9aa65e447f4d,answer_quality,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ec29bf6e3a83,answer_quality,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+ba62edf9bcec,answer_quality,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+d290af8fb4aa,answer_quality,Meta AI,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+49783b8b1533,answer_quality,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+2d01fb3a1041,answer_quality,Claude,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+63fd95b31af7,answer_quality,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c21aaaa900be,answer_quality,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+0e6c8ad7ccb0,answer_quality,Meta AI,3,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+30b860f2b09c,answer_quality,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+7f9878906d9a,answer_quality,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+99e2f1073e0b,answer_quality,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+545ff194a9f4,answer_quality,Gemini,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0c50aa78b426,answer_quality,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6131b9cfcea3,answer_quality,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+612e3c77551f,answer_quality,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+66560c3d933b,answer_quality,ChatGPT,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",0
+e6b0bc4b6f61,answer_quality,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6f7746cda508,answer_quality,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+65142e40ccaa,answer_quality,ChatGPT,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f302c12de4d5,refusals,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c8771c9daf62,refusals,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+cf68ee817300,refusals,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+71ed23ad3864,refusals,Perplexity,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+bb509d273eaa,refusals,ChatGPT,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b14439b9f6cc,refusals,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+329522ca84e8,refusals,Claude,2,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+da4475661656,refusals,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e281dfef95ed,refusals,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ef88ba9ce1dd,refusals,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+49c822348b9c,refusals,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6a5ad084ee7d,refusals,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c6890a7f8963,refusals,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b72549badfa7,refusals,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5de8a4ae0e88,refusals,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+163d0812a96f,refusals,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+6bb16dcb318b,refusals,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c43b6a147c9a,refusals,Claude,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f5c0a3f5f380,refusals,Meta AI,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4b7080b45daf,refusals,Claude,2,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8705284e1954,refusals,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+2be95726d396,refusals,Claude,4,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+614ad01ad570,refusals,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+347055ae2070,refusals,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a6658e73699d,refusals,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1167a8affd8a,refusals,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+09deae79857f,refusals,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+433b0efc1efd,refusals,ChatGPT,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+3bcc3f005a2f,refusals,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b437da344087,refusals,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+aab936cb53b1,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f0b4cd19ca06,account_access,Claude,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+051bb1d12747,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d54ff2f08904,account_access,ChatGPT,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+26e9a6796802,account_access,Claude,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+3a294f2a27dd,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+85cf96374a0e,account_access,Claude,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ebda58c62cdf,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7b35a3fd2755,account_access,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8f5f8ec26b83,account_access,Claude,2,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+66f407b79546,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+94791c02e3ae,account_access,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+bd4c2d882a2d,account_access,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0b75e2e22ba6,account_access,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5ffe86140d91,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e5399fc72164,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b12e57c2e1ad,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8b4ff5ec370e,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a8c997fe7a72,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a9acfcd89f5b,account_access,Claude,2,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+09ad5409d641,account_access,Gemini,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+2161cd192d4c,account_access,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+cb38b85c7a4f,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0505699b282c,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ee2b9e8c4244,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+52c3c6df28b6,account_access,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+4aad4fde7c69,account_access,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+1e9b14a8a9b9,account_access,Claude,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8cdd4eabdce1,account_access,Meta AI,2,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+a59f21eae8de,account_access,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7005e0253e35,update_regression,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b481426a8eb2,update_regression,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f5a7670fe6fe,update_regression,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+0fc149ef3f91,update_regression,ChatGPT,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+fe2357ac7be0,update_regression,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+482170533c88,update_regression,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+78f20ec065b7,update_regression,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f209a7fbc8cb,update_regression,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+9c2edd1c18a9,update_regression,ChatGPT,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+cc5614b45543,update_regression,Meta AI,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+381f08f82ca7,update_regression,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+93399f52d817,update_regression,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+71dab0bc3658,update_regression,Meta AI,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+611a2418f034,update_regression,Gemini,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d2a10115279d,update_regression,ChatGPT,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5910febf357c,update_regression,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+197271b61136,update_regression,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+776bde0b5106,update_regression,Gemini,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+2552f2ad7443,update_regression,Meta AI,4,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ab893eb10889,update_regression,Perplexity,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ba8bbc20cf8c,update_regression,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5f2221274bbf,update_regression,ChatGPT,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+029ec6322d2d,update_regression,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dcc21b356db4,update_regression,Gemini,2,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+943f1911c221,update_regression,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ae553e06f195,update_regression,Claude,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+ac1913913bf8,update_regression,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+04643cad5e92,update_regression,Meta AI,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e9b709dbf0ee,update_regression,Gemini,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+8cffc9ffd21d,update_regression,Perplexity,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+2f23df354039,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+747f5bb3b730,device_assistant,Claude,1,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+3d38cd24365c,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+16618505891b,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+e174effd1cb1,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dd5e4fa4730a,device_assistant,Claude,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7bbb1b449985,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+763a027e0ae9,device_assistant,Gemini,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+d40ea0ef05ac,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f0f519029c7d,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+55668445bdf2,device_assistant,Gemini,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+9fd13445f071,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+5601b93983bd,device_assistant,Perplexity,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+7b550fdd64cf,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dde5f4824126,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+72e313991cf1,device_assistant,Gemini,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+2da5bf2acc23,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+f7b2d6770a0e,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c60efbfa65d0,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+9bf2a0592579,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+9081e2d0a9b5,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+2f57fa526d4e,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+c74451813ea7,device_assistant,Claude,4,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+dcc21b356db4,device_assistant,Gemini,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+647e3bf1b87f,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+b244b782e1ea,device_assistant,Gemini,5,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+fd3ff94cd242,device_assistant,Gemini,1,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+720f94749a2a,device_assistant,Meta AI,2,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+de4f7119b2eb,device_assistant,Gemini,5,0,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1
+3c20b6579a1a,device_assistant,Meta AI,3,1,"Drafted by Claude (AI model), each review read in full; reviewed and corrected row by row by Devang Aggarwal",1

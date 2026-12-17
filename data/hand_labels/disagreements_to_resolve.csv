@@ -1,0 +1,13 @@
+review_key,row,category,app,anthony,devang_reviewed
+b72549badfa7,1,refusals,Claude,1,0
+66560c3d933b,6,answer_quality,ChatGPT,1,0
+611a2418f034,10,update_regression,Gemini,0,1
+c758c0f2755e,16,privacy,Meta AI,1,0
+b97328813286,17,cost_limits,Perplexity,0,1
+dcf84d1ce0f3,23,answer_quality,Meta AI,0,1
+0c812517d5c2,24,speed_reliability,Meta AI,0,1
+4e2a1d380d79,25,cost_limits,Perplexity,1,0
+d290af8fb4aa,29,answer_quality,Meta AI,1,0
+c43b6a147c9a,34,refusals,Claude,0,1
+8f5f8ec26b83,36,account_access,Claude,1,0
+9c2edd1c18a9,37,update_regression,ChatGPT,0,1
