@@ -5,7 +5,9 @@ Every file here is built from the data behind the final submission. Two changes 
 - **Scrambled IDs.** Each Google Play review ID is replaced by `review_key`, a random 12-character key. The same review has the same key in every file, so the files still join. The table that maps keys back to Google's IDs was never saved.
 - **No review text.** The text of each review is left out. The keyword tags and word counts computed from it are kept.
 
-Reviewer names and pictures were never collected. Dates are calendar days (YYYY-MM-DD).
+Reviewer names and pictures were never collected.
+
+**What the licenses cover.** The complaint tags, word counts, cleaning flags and hand labels are our work, shared under [CC BY 4.0](LICENSE-CC-BY-4.0). The fields that come from Google Play (`stars`, `date`, `app`, `version`, `thumbs_up` and `dev_replied`) are not ours to license and stay under Google Play's terms. Dates are calendar days (YYYY-MM-DD).
 
 ## `data/reviews.csv.gz`
 

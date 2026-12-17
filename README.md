@@ -109,3 +109,12 @@ The notebook reads the review text, so it can't be rerun from these files. Its s
 Anthony Martinez and Devang Aggarwal designed and wrote the analysis together. Independent work, as part of UCLA Anderson's MBA curriculum. Claude (Anthropic) drafted the first pass of the 240 validation labels, which Devang Aggarwal reviewed and corrected row by row, and helped build the interactive page. The client is hypothetical: this work is not affiliated with or endorsed by Anthropic, Google or any app maker.
 
 </details>
+
+<details>
+<summary><b>License</b></summary>
+
+- **Code** (the code in `analysis/final_project.ipynb` and `writeup/build_pdf.py`): [MIT](LICENSE).
+- **Everything else** we made (the write-up, README, data guide, charts, notebook text and figures, and the complaint tags and hand labels in `data/`): [CC BY 4.0](LICENSE-CC-BY-4.0). You can share and adapt it if you credit Anthony Martinez and Devang Aggarwal.
+- **Not covered:** the fields that come from Google Play (star ratings, dates, app names and versions, helpful votes, and whether the developer replied) stay under Google Play's terms. See [DATA.md](DATA.md).
+
+</details>
